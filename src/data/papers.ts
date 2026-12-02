@@ -63,16 +63,20 @@ export const papers: Paper[] = [
       prefix: "Featured in ",
       label: "CNTR News",
       href: "https://cntr.brown.edu/news/2026-10-30/aig-ncii-ecosystem",
-      additionalLinks: [{
-        label: "Brown CS News",
-        href: "https://blog.cs.brown.edu/2026/11/04/cntrs-new-interactive-website-maps-the-tech-ecosystem-behind-deepfake-abuse/",
-      }, {
-        label: "Brown News",
-        href: "https://www.brown.edu/news/2026-11-09/ai-deepfake-legislation",
-      }, {
-        label: "The Brown Daily Herald",
-        href: "https://www.browndailyherald.com/article/f1fe3e6e-f670-4f72-9525-a8d590f110e5",
-      }],
+      additionalLinks: [
+        {
+          label: "Brown CS News",
+          href: "https://blog.cs.brown.edu/2026/11/04/cntrs-new-interactive-website-maps-the-tech-ecosystem-behind-deepfake-abuse/",
+        },
+        {
+          label: "Brown News",
+          href: "https://www.brown.edu/news/2026-11-09/ai-deepfake-legislation",
+        },
+        {
+          label: "The Brown Daily Herald",
+          href: "https://www.browndailyherald.com/article/f1fe3e6e-f670-4f72-9525-a8d590f110e5",
+        },
+      ],
       suffix: ".",
     },
     detail: "Michelle L. Ding, Haya Bugshan, and Maja Mishevska",
@@ -88,6 +92,17 @@ export const papers: Paper[] = [
       "A visual storytelling project and living evidence database translating research on the technologies enabling AI-generated non-consensual intimate imagery into a public resource for understanding and intervention.",
     year: "2026",
     href: "https://ncii-ecosystem.org/",
+  },
+  {
+    id: "tafy",
+    topic: "Youth digital safety",
+    category: "resource",
+    title: "Technology Assessment for Youth (TAFY)",
+    detail: "SWRL",
+    description:
+      "A pilot assessment designed to help caregivers and youth-serving practitioners understand young people's technology use, identify potential digital safety risks, and guide conversations around privacy, education, and safety planning.",
+    year: "2026",
+    href: "https://www.swrlab.com/tafy/",
   },
   {
     id: "impact-afghanistan",
