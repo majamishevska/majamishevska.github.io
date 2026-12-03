@@ -44,7 +44,9 @@ export const papers: Paper[] = [
     id: "ai-gender-based-harms-white-paper",
     format: "White paper",
     title: "Understanding and Addressing AI-Facilitated Gender-Based Harms",
-    year: "Forthcoming",
+    year: "2026",
+    detail:
+      "Diana Freed, Ermira Uldedaj, Maja Mishevska, Alyssa Lanter, Jackson Schwartz, Marianne Sharko, Lauri Goldkind",
     venues: [
       {
         prefix: "Key findings from the ",
